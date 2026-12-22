@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAST SOLUTIONS CO. LTD | Trading, Procurement, Construction & Logistics - Juba, South Sudan</title>
+<meta name="description" content="Fast Solutions Co. Ltd - General Trading, Procurement, Construction Materials, Real Estate, Logistics & Consultancy in Juba, South Sudan.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+:root{--blue:#0B2F5A;--blue2:#12467F;--orange:#F58220;--orange2:#FF9A3D;--light:#F4F7FB;--dark:#1A1A1A;--green:#25D366}
+body{background:var(--light);color:var(--dark);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+/* TOP BAR */
+.topbar{background:var(--blue);color:#fff;font-size:13px;padding:8px 0}
+.topbar .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.topbar a:hover{color:var(--orange2)}
+/* HEADER */
+header{background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+header .container{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:48px;height:48px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:900;font-size:22px;border-radius:10px}
+.logo-mark span{color:var(--orange)}
+.logo h1{font-size:20px;line-height:1;color:var(--blue);letter-spacing:.3px}
+.logo h1 small{display:block;font-size:11px;letter-spacing:2.5px;color:var(--orange);margin-top:4px}
+nav{display:flex;gap:22px;font-weight:600;font-size:14px}
+nav a:hover{color:var(--orange)}
+.btn{padding:11px 20px;border-radius:8px;font-weight:700;font-size:14px;display:inline-block;border:none;cursor:pointer}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-green{background:var(--green);color:#fff}
+.btn-outline{background:#fff;border:2px solid var(--blue);color:var(--blue)}
+.mobile-menu{display:none;font-size:26px;cursor:pointer}
+/* HERO */
+.hero{background:linear-gradient(90deg, rgba(11,47,90,.95) 0%, rgba(11,47,90,.75) 55%, rgba(11,47,90,.15) 100%), url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1400&q=80') center/cover;color:#fff;padding:70px 0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.hero h2{font-size:48px;line-height:1.05;margin:12px 0 14px}
+.hero h2 span{color:var(--orange2)}
+.hero p{font-size:17px;opacity:.92;max-width:560px}
+.badge{background:var(--orange);padding:6px 12px;border-radius:20px;font-size:12px;font-weight:800;letter-spacing:1px}
+.hero-btns{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+.hero-card{background:#fff;color:#222;border-radius:16px;padding:22px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.hero-card h3{color:var(--blue);font-size:18px}
+.hero-card p{font-size:13px;color:#666;margin:6px 0 14px}
+.hero-card label{font-size:12px;font-weight:700}
+.hero-card input,.hero-card select,.hero-card textarea{width:100%;padding:11px;border:1px solid #ddd;border-radius:8px;margin:5px 0 12px;font-size:14px}
+.stats{display:flex;gap:18px;margin-top:28px;flex-wrap:wrap}
+.stat b{font-size:24px;display:block}
+.stat span{font-size:12px;opacity:.85}
+/* SECTIONS */
+.section{padding:60px 0}
+.section h2{font-size:32px;color:var(--blue);text-align:center}
+.section p.sub{text-align:center;color:#666;max-width:700px;margin:10px auto 28px}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.filter-btn{padding:9px 18px;border-radius:20px;border:1px solid #ddd;background:#fff;cursor:pointer;font-weight:600}
+.filter-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.06);transition:.2s}
+.card:hover{transform:translateY(-4px)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:18px}
+.card-body h3{color:var(--blue);font-size:18px}
+.card-body p{font-size:14px;color:#555;margin:8px 0 14px;min-height:66px}
+.tag{font-size:11px;background:#FFF0E0;color:#B45309;padding:4px 9px;border-radius:20px;font-weight:700}
+.card-footer{display:flex;justify-content:space-between;align-items:center}
+.link{color:var(--orange);font-weight:700;font-size:14px}
+/* ABOUT + WHY */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.split img{width:100%;border-radius:14px;height:320px;object-fit:cover}
+.why{background:var(--blue);color:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.why-item{background:rgba(255,255,255,.08);padding:20px;border-radius:12px}
+.why-item b{font-size:18px}
+/* QUOTE */
+.quote{background:#fff;border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:24px;box-shadow:0 8px 30px rgba(0,0,0,.07)}
+.quote input,.quote select,.quote textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:8px;margin:6px 0 14px}
+.quote label{font-size:13px;font-weight:700}
+/* FOOTER */
+footer{background:#071A33;color:#fff;padding:40px 0 20px;margin-top:0}
+footer .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
+footer h4{margin-bottom:12px;color:var(--orange2)}
+footer p,footer li{font-size:14px;opacity:.85;list-style:none;margin-bottom:8px}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:24px;padding-top:16px;text-align:center;font-size:13px;opacity:.7}
+/* WHATSAPP FLOAT */
+.wa-float{position:fixed;right:18px;bottom:18px;background:var(--green);color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:28px;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:200}
+@media(max-width:900px){
+  .hero-grid,.split,.quote{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  nav{display:none}
+  .mobile-menu{display:block}
+  .hero h2{font-size:34px}
+  footer .fgrid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){.grid,.why-grid{grid-template-columns:1fr} footer .fgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="container">
+  <span>📍 Gudele (1) Rock-City Road, Juba, South Sudan</span>
+  <span>📞 <a href="tel:+211919805053">+211 919 805 053</a> &nbsp;|&nbsp; ✉️ <a href="mailto:fastsolutionsco.ltd@gmail.com">fastsolutionsco.ltd@gmail.com</a></span>
+</div></div>
+
+<header><div class="container">
+  <a href="#" class="logo"><div class="logo-mark">F<span>S</span></div><h1>FAST SOLUTIONS<small>CO. LTD</small></h1></a>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#why">Why Us</a><a href="#contact">Contact</a>
+  </nav>
+  <div style="display:flex;gap:10px;align-items:center">
+    <a class="btn btn-orange" href="#quote">Request a Quote</a>
+    <div class="mobile-menu" onclick="document.getElementById('nav').style.display=document.getElementById('nav').style.display==='flex'?'none':'flex'">☰</div>
+  </div>
+</div></header>
+
+<section class="hero" id="home"><div class="container hero-grid">
+  <div>
+    <span class="badge">TRUSTED IN SOUTH SUDAN • SINCE 2020</span>
+    <h2>Fast Solutions for <span>Business, Supply & Logistics</span> in South Sudan</h2>
+    <p>From procurement for NGOs & government to construction materials, real estate and nationwide logistics — we deliver fast, reliably and transparently.</p>
+    <div class="hero-btns">
+      <a href="#quote" class="btn btn-orange">Request a Quote →</a>
+      <a href="https://wa.me/211919805053?text=Hello%20Fast%20Solutions,%20I%20need%20a%20quote" target="_blank" class="btn btn-green">💬 WhatsApp Us</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>500+</b><span>Orders Delivered</span></div>
+      <div class="stat"><b>120+</b><span>NGO & Corporate Clients</span></div>
+      <div class="stat"><b>10</b><span>States Covered</span></div>
+      <div class="stat"><b>24h</b><span>Quote Response</span></div>
+    </div>
+  </div>
+  <div class="hero-card">
+    <h3>⚡ Get a Fast Quote</h3>
+    <p>Fill this — it opens WhatsApp with your details ready to send.</p>
+    <label>Your Name</label><input id="qName" placeholder="e.g. John Deng">
+    <label>Service Needed</label>
+    <select id="qService"><option>General Trading</option><option>Procurement & Institutional Supplies</option><option>Construction Materials</option><option>Real Estate & Property Management</option><option>Agriculture & Food Trade</option><option>Transportation & Logistics</option><option>Consultancy & Business Support</option></select>
+    <label>What do you need?</label><textarea id="qMsg" rows="3" placeholder="e.g. 200 bags cement to Juba, delivery by Friday..."></textarea>
+    <button class="btn btn-green" style="width:100%" onclick="sendQuote()">Send on WhatsApp →</button>
+    <p style="font-size:12px;text-align:center;margin-top:10px">Or call: <b>+211 919 805 053</b> / <b>+211 929 220 052</b></p>
+  </div>
+</div></section>
+
+<section class="section" id="services"><div class="container">
+  <h2>Our Services</h2>
+  <p class="sub">Click a category to filter instantly — no page reload. We serve NGOs, Government, Corporates & Individuals across South Sudan.</p>
+  <div class="filters" id="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="trading">Trading</button>
+    <button class="filter-btn" data-filter="procurement">Procurement</button>
+    <button class="filter-btn" data-filter="construction">Construction</button>
+    <button class="filter-btn" data-filter="logistics">Logistics</button>
+    <button class="filter-btn" data-filter="realestate">Real Estate</button>
+    <button class="filter-btn" data-filter="consultancy">Consultancy</button>
+  </div>
+  <div class="grid" id="serviceGrid"></div>
+</div></section>
+
+<section class="section" id="about" style="padding-top:0"><div class="container split">
+  <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=80" alt="Construction Juba">
+  <div>
+    <h2 style="text-align:left">About Fast Solutions Co. Ltd</h2>
+    <p style="margin:14px 0;color:#555">Fast Solutions Co. Ltd is a South Sudanese company based in Juba, committed to bridging the gap between demand and reliable supply. We support humanitarian, government and private sector operations with quality goods, transparent pricing and on-time delivery.</p>
+    <ul style="list-style:none;line-height:2">
+      <li>✅ <b>Local expertise</b> — We know Juba, Gudele, and all 10 states</li>
+      <li>✅ <b>NGO & Institutional Ready</b> — Quotations, invoices, delivery notes</li>
+      <li>✅ <b>Transparent pricing</b> — No hidden costs</li>
+      <li>✅ <b>Nationwide delivery</b> — Juba, Wau, Malakal, Bentiu, Bor & more</li>
+    </ul>
+    <a href="#quote" class="btn btn-blue" style="margin-top:16px">Work With Us →</a>
+  </div>
+</div></section>
+
+<section class="section why" id="why"><div class="container">
+  <h2 style="color:#fff">Why Choose Us?</h2>
+  <p class="sub" style="color:#cbd5e1">We are not just suppliers. We are your partner on the ground in South Sudan.</p>
+  <div class="why-grid">
+    <div class="why-item"><b>⚡ Speed</b><p style="font-size:14px;opacity:.85;margin-top:6px">Quotes in 24h. Fast sourcing and dispatch from Juba.</p></div>
+    <div class="why-item"><b>🤝 Trusted</b><p style="font-size:14px;opacity:.85;margin-top:6px">Trusted by NGOs, businesses & government institutions.</p></div>
+    <div class="why-item"><b>📦 Quality</b><p style="font-size:14px;opacity:.85;margin-top:6px">Verified suppliers, quality-checked goods before delivery.</p></div>
+    <div class="why-item"><b>🇸🇸 Local</b><p style="font-size:14px;opacity:.85;margin-top:6px">South Sudanese team, local networks, nationwide reach.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="quote"><div class="container">
+  <h2>Request a Quote</h2>
+  <p class="sub">Tell us what you need. We reply within 24 hours.</p>
+  <div class="quote">
+    <div>
+      <h3 style="color:var(--blue)">Send Your Request</h3>
+      <p style="font-size:14px;color:#666;margin:8px 0 16px">Fill the form — it will open WhatsApp with everything pre-filled, or email us directly.</p>
+      <label>Full Name *</label><input id="fName" placeholder="Your name">
+      <label>Phone / WhatsApp</label><input id="fPhone" placeholder="+211 ...">
+      <label>Email</label><input id="fEmail" placeholder="you@email.com">
+    </div>
+    <div>
+      <label>Service Needed *</label>
+      <select id="fService"><option>General Trading</option><option>Procurement & Institutional Supplies</option><option>Construction Materials</option><option>Real Estate & Property Management</option><option>Agriculture & Food Trade</option><option>Transportation & Logistics</option><option>Consultancy & Business Support</option></select>
+      <label>Details *</label><textarea id="fDetails" rows="4" placeholder="Quantity, location, delivery date..."></textarea>
+      <button class="btn btn-green" style="width:100%" onclick="sendFullQuote()">Send via WhatsApp →</button>
+      <a href="mailto:fastsolutionsco.ltd@gmail.com" class="btn btn-outline" style="width:100%;text-align:center;margin-top:10px">Send via Email</a>
+    </div>
+  </div>
+</div></section>
+
+<footer id="contact"><div class="container">
+  <div class="fgrid">
+    <div><h4>FAST SOLUTIONS CO. LTD</h4><p>Your reliable partner for trading, procurement, construction, logistics & consultancy in South Sudan.</p><p>📍 Gudele (1) Rock-City Road, Juba</p></div>
+    <div><h4>Services</h4><ul><li>General Trading</li><li>Procurement</li><li>Construction Materials</li><li>Logistics</li><li>Real Estate</li></ul></div>
+    <div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#quote">Request Quote</a></li></ul></div>
+    <div><h4>Contact</h4><p>📞 +211 919 805 053</p><p>📞 +211 929 220 052</p><p>✉️ fastsolutionsco.ltd@gmail.com</p><p>🕒 Mon - Sat: 8am - 6pm</p></div>
+  </div>
+  <div class="copy">© 2026 Fast Solutions Co. Ltd • Juba, South Sudan • All rights reserved.</div>
+</div></footer>
+
+<a class="wa-float" href="https://wa.me/211919805053?text=Hello%20Fast%20Solutions" target="_blank">💬</a>
+
+<script>
+const services=[
+ {cat:'trading',title:'General Trading',desc:'Import & supply of consumer goods, electronics, office supplies, and general merchandise for businesses and institutions.',img:'https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=800&q=80',tag:'TRADING'},
+ {cat:'procurement',title:'Procurement & Institutional Supplies',desc:'Bulk procurement for NGOs, government & corporates. Quotations, invoices, delivery notes, and compliant documentation.',img:'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80',tag:'PROCUREMENT'},
+ {cat:'construction',title:'Construction Materials',desc:'Cement, steel, timber, roofing, plumbing, electrical & finishing materials. Delivered to site in Juba and across states.',img:'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80',tag:'CONSTRUCTION'},
+ {cat:'realestate',title:'Real Estate & Property Management',desc:'Plots, houses, offices & warehouses for rent/sale in Juba. Property management and verification services.',img:'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80',tag:'REAL ESTATE'},
+ {cat:'trading',title:'Agriculture & Food Trade',desc:'Maize, rice, sorghum, cooking oil, sugar & food commodities. Reliable supply for markets, schools & humanitarian programs.',img:'https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=800&q=80',tag:'AGRICULTURE'},
+ {cat:'logistics',title:'Transportation & Logistics',desc:'Trucking, clearing, warehousing & distribution across Juba, Wau, Malakal, Bentiu, Bor and border points.',img:'https://images.unsplash.com/photo-1519003722824-194d4455a60c?w=800&q=80',tag:'LOGISTICS'},
+ {cat:'consultancy',title:'Consultancy & Business Support',desc:'Market research, business registration support, tender guidance, and advisory for entering South Sudan market.',img:'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80',tag:'CONSULTANCY'},
+];
+function render(filter='all'){
+  const grid=document.getElementById('serviceGrid');
+  grid.innerHTML='';
+  services.filter(s=>filter==='all'||s.cat===filter).forEach(s=>{
+    grid.innerHTML+=`<div class="card"><img src="${s.img}"><div class="card-body"><span class="tag">${s.tag}</span><h3 style="margin-top:8px">${s.title}</h3><p>${s.desc}</p><div class="card-footer"><a class="link" href="https://wa.me/211919805053?text=${encodeURIComponent('Hello, I need: '+s.title)}" target="_blank">Get Quote →</a><span>⭐ Trusted</span></div></div></div>`;
+  });
+}
+render();
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    render(btn.dataset.filter);
+  });
+});
+function sendQuote(){
+  const name=document.getElementById('qName').value||'Client';
+  const service=document.getElementById('qService').value;
+  const msg=document.getElementById('qMsg').value||'I need a quote';
+  const text=`Hello Fast Solutions, I am ${name}. I need: ${service}. Details: ${msg}`;
+  window.open('https://wa.me/211919805053?text='+encodeURIComponent(text),'_blank');
+}
+function sendFullQuote(){
+  const name=document.getElementById('fName').value||'Client';
+  const phone=document.getElementById('fPhone').value||'';
+  const email=document.getElementById('fEmail').value||'';
+  const service=document.getElementById('fService').value;
+  const details=document.getElementById('fDetails').value||'';
+  const text=`NEW QUOTE REQUEST\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nService: ${service}\nDetails: ${details}`;
+  window.open('https://wa.me/211919805053?text='+encodeURIComponent(text),'_blank');
+}
+</script>
+</body>
+</html>
